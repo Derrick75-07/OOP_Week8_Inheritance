@@ -6,13 +6,14 @@ Inheritance lab: a guided Person and Customer example, and an event ticket exerc
 
 The project uses Java 21 and Maven. Open it in IntelliJ IDEA, then run `demo.CustomerTest` for Part 1 and `tickets.Main` for Part 2.
 
-## Part 1 - Person and Customer (`demo` package)
+## Part 1: Person and Customer (`demo` package)
 
 `Customer` extends `Person`. Run `CustomerTest` to see both ways of building a `Customer`:
 
 ```text
 Customer{person=Person{name='Paul L', address='1 High Street', phoneNumber='0851234567'}, customerNumber=1001, mailingList=true}
 Customer{person=Person{name='Bob Jones', address='2 Low Street', phoneNumber='0867654321'}, customerNumber=1002, mailingList=false}
+Bob Jones, 2 Low Street, 0867654321, 1002, false
 ```
 
 **Which constructor initialises the three inherited `Person` fields?**
@@ -24,14 +25,14 @@ The `Person` constructor. `Customer` calls it first using `super(name, address, 
 **What is `super.toString()` for in `Customer`?**
 It runs the `Person` version of `toString()` to get the name, address and phone number. `Customer` then adds its own two fields, so the `Person` code is not repeated.
 
-## Part 2 - Event tickets (`tickets` package)
+## Part 2: Event tickets (`tickets` package)
 
-| Class | Extra member | `calculatePrice()` |
-|---|---|---|
-| `Ticket` | None (superclass) | Base price |
-| `StudentTicket` | `studentId` | Base price less 20% |
-| `VIPTicket` | `getBenefits()` | Base price plus €25 |
-| `EarlyBirdTicket` (optional extension) | None | Base price less €10, never below €0 |
+| Class                                  | Extra member      | `calculatePrice()`                  |
+|----------------------------------------|-------------------|-------------------------------------|
+| `Ticket`                               | None (superclass) | Base price                          |
+| `StudentTicket`                        | `studentId`       | Base price less 20%                 |
+| `VIPTicket`                            | `getBenefits()`   | Base price plus €25                 |
+| `EarlyBirdTicket` (optional extension) | None              | Base price less €10, never below €0 |
 
 Run `tickets.Main` to print the prices:
 
@@ -46,10 +47,10 @@ Benefits: Priority entry and reserved seating
 
 ## Price check
 
-| Base price | Standard | Student | VIP |
-|---|---|---|---|
-| €50 | €50 | €40 | €75 |
-| €80 | €80 | €64 | €105 |
+| Base price | Standard | Student | VIP  |
+|------------|----------|---------|------|
+| €50        | €50      | €40     | €75  |
+| €80        | €80      | €64     | €105 |
 
 For `EarlyBirdTicket`, a €50 base price becomes €40 and a €7 base price becomes €0.
 

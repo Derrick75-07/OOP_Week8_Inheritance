@@ -14,5 +14,11 @@ public class CustomerTest {
 
         System.out.println(first);
         System.out.println(second);
+
+        // Customer inherits the first three getters from Person.
+        System.out.println(second.getName() + ", " + second.getAddress()
+                + ", " + second.getPhoneNumber()
+                + ", " + second.getCustomerNumber()
+                + ", " + second.isMailingList());
     }
 }

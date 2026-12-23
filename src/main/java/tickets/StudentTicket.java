@@ -3,7 +3,7 @@ package tickets;
 public class StudentTicket extends Ticket {
     private static final double DISCOUNT = 0.20;
 
-    private String studentId;
+    private final String studentId;
 
     public StudentTicket(String eventName, String holderName, double basePrice,
                          String studentId) {

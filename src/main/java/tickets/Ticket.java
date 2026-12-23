@@ -1,9 +1,9 @@
 package tickets;
 
 public class Ticket {
-    private String eventName;
-    private String holderName;
-    private double basePrice;
+    private final String eventName;
+    private final String holderName;
+    private final double basePrice;
 
     public Ticket(String eventName, String holderName, double basePrice) {
         this.eventName = eventName;

@@ -7,6 +7,8 @@ public class VIPTicket extends Ticket {
         super(eventName, holderName, basePrice);
     }
 
+    // Every VIP ticket has the same benefits.
+    @SuppressWarnings("SameReturnValue")
     public String getBenefits() {
         return "Priority entry and reserved seating";
     }
